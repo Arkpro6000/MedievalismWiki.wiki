@@ -11,5 +11,5 @@ When you spawn you might be frighten by the look of the game, but dont worry tha
 ![](https://i.imgur.com/GkM8cHt.png)
 5. And with this this plant fiber there will be fiber string.
 ![](https://i.imgur.com/7UaryxD.png)
-6. Then craft a flint axe for you to continue you journey.
+6. Then craft a flint axe for you to continue your journey.
 ![](https://i.imgur.com/GbOnV5l.png)
