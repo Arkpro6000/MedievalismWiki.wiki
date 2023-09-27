@@ -1,3 +1,6 @@
+
+![](https://i.imgur.com/mUpLdi8.png)
+
 _Welcome to the Medievalism wiki!_
 
 _This will get you setup to play knowing what you'll need_
