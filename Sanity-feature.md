@@ -1,63 +1,63 @@
-**Activities that keep you sane**
+_**Activities that keep you sane**_
 
-Staying fed
+* Staying fed
 
-Enjoying a company of your pet or sane player
+* Enjoying a company of your pet or sane player
 
-Listening to calming melodies
+* Listening to calming melodies
 
-Walking on dirt paths and carpets
+* Walking on dirt paths and carpets
 
-Being near campfires
+* Being near campfires
 
-Sleeping
+* Sleeping
 
-Fishing
+* Fishing
 
-Spawning chickens from eggs
+* Spawning chickens from eggs
 
-Wearing a garland
+* Wearing a garland
 
-Earning advancements
+* Earning advancements
 
-Breeding and shearing animals
+* Breeding and shearing animals
 
-Trading with villagers
+* Trading with villagers
 
-Eating healthy food
+* Eating healthy food
 
-Potting flowers
+* Potting flowers
 
-**Activities that have negative impact on your mental health**
+_**Activities that have negative impact on your mental health**_
 
-Being hungry
+* Being hungry
 
-Consuming unhealthy food
+* Consuming unhealthy food
 
-Getting wet
+* Getting wet
 
-Being near insane players
+* Being near insane players
 
-Getting hurt
+* Getting hurt
 
-Staying in the dark
+* Staying in the dark
 
-Being around monsters
+* Being around monsters
 
-Having your movement restrained
+* Having your movement restrained
 
-Listening to unsettling melodies
+* Listening to unsettling melodies
 
-Breaking infested blocks
+* Breaking infested blocks
 
-Trampling farmlands
+* Trampling farmlands
 
-Hurting animals
+* Hurting animals
 
-Letting your pet pass away
+* Letting your pet pass away
 
-Teleporting between dimensions
+* Teleporting between dimensions
 
-Getting struck by lightning
+* Getting struck by lightning
 
-Provoking an enderman
+* Provoking an enderman
