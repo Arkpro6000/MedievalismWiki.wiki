@@ -1,8 +1,33 @@
-This mod adds a new vital for you to manage - sanity, your mental health scale. Failing to keep your sanity at high levels may have drastic consequences on your survival, including fatal outcome.
+**Activities that keep you sane**
+Staying fed
+Enjoying a company of your pet or sane player
+Listening to calming melodies
+Walking on dirt paths and carpets
+Being near campfires
+Sleeping
+Fishing
+Spawning chickens from eggs
+Wearing a garland
+Earning advancements
+Breeding and shearing animals
+Trading with villagers
+Eating healthy food
+Potting flowers
 
-As your sanity drops, you start hearing and seeing things, your vision becomes muddy and blurry, as well as your mind cloudy, until eventually you start getting attacked by the creations of your own mind, inner entities.
-
-Certain mobs will also react accordingly to your unstable mental condition...
-
-There are multiple ways to restore your sanity, as well as multiple ways to lose it. Visit the [wiki](https://github.com/croissantnova/SanityDescentIntoMadness/wiki/Activities-that-affect-sanity) to see them all.
-The first thing you might want to do, however, is to craft a garland from any small flowers you encounter on your journey. This nice little accessory should help you stay sane for a bit longer. Be wary, though, that water makes it wither away much faster!
+**Activities that have negative impact on your mental health**
+Being hungry
+Consuming unhealthy food
+Getting wet
+Being near insane players
+Getting hurt
+Staying in the dark
+Being around monsters
+Having your movement restrained
+Listening to unsettling melodies
+Breaking infested blocks
+Trampling farmlands
+Hurting animals
+Letting your pet pass away
+Teleporting between dimensions
+Getting struck by lightning
+Provoking an enderman
