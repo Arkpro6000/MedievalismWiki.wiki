@@ -1,6 +1,6 @@
 _**Farmers Delight is a complex Mod**_
 
-[Their Wiki](https://github.com/vectorwing/FarmersDelight.wiki.git)
+[Their Wiki](https://github.com/vectorwing/FarmersDelight/wiki)
 
 _**(Additions):**_
 
