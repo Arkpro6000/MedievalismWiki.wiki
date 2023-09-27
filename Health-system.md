@@ -3,7 +3,7 @@ _**HEALTH SYSTEM:**_
 The old health bar got replaced by 8 different health regions, so your Head, Body, Legs and Feet have their own health bar.
 
 
-This mod disables vanilla health regeneration by default. This effect stays even if you remove the mod. It can be changed in the config or by typing /gamerule naturalRegeneration true.
+This disables vanilla health regeneration by default. It can be changed in the config or by typing /gamerule naturalRegeneration true.
 Healing can be done by using bandages or plaster. When you right click them in your inventory, you get a GUI where you can choose where you want to apply it.
 You will die as soon as your head or body health drop to zero.
 
