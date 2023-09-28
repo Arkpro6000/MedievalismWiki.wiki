@@ -19,6 +19,7 @@ _**Activities that keep you sane**_
 * Wearing a garland
 
 ![](https://raw.githubusercontent.com/croissantnova/SanityDescentIntoMadness/main/readme/garland_craft.png)
+
 (Can deteriorate in water)
 
 * Earning advancements
