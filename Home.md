@@ -22,3 +22,5 @@ _**Pages:**_
 [Dimensions](https://github.com/Arkpro6000/MedievalismWiki/wiki/Dimensions)
 
 [Magic - Part 1](https://github.com/Arkpro6000/MedievalismWiki/wiki/Magic-%E2%80%90-Part-1)
+
+[Bounty Boards](https://github.com/Arkpro6000/MedievalismWiki/wiki/Bounty-Boards)
