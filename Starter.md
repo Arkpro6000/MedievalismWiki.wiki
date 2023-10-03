@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/mUpLdi8.png)
+(Before 1.3.4)
 When you spawn you might be frighten by the look of the game, but dont worry that wont be for long.
 
 1. You need to look for gravel to break, and sticks.
